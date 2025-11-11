@@ -7,7 +7,7 @@ Deliverables
 
 - GitHub repository: Replace the URL below with your repo link (example):
 
-	https://github.com/<your-username>/pexels-clone
+	[https://github.com/<your-username>/pexels-clone](https://github.com/Sunnykrp/pexels-clone)
 
 - README: This file (usage, features, run instructions).
 
